@@ -1,0 +1,9 @@
+services:
+  soccer-tactics:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: soccer-tactics
+    ports:
+      - "8083:80"
+    restart: unless-stopped
